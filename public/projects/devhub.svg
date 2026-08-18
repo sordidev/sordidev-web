@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<rect width="1200" height="750" fill="#f7f7f5"/>
+<rect x="0" y="0" width="1200" height="70" fill="#ffffff"/>
+<rect x="48" y="32" width="120" height="8" fill="#111111"/>
+<rect x="0" y="70" width="250" height="680" fill="#ffffff"/>
+<rect x="40" y="110" width="150" height="8" fill="#ebebe7"/>
+<rect x="40" y="156" width="120" height="8" fill="#111111"/>
+<rect x="40" y="202" width="90" height="8" fill="#ebebe7"/>
+<rect x="40" y="248" width="60" height="8" fill="#ebebe7"/>
+<rect x="40" y="294" width="150" height="8" fill="#ebebe7"/>
+<rect x="40" y="340" width="120" height="8" fill="#ebebe7"/>
+<rect x="40" y="386" width="90" height="8" fill="#ebebe7"/>
+<rect x="40" y="432" width="60" height="8" fill="#ebebe7"/>
+<rect x="340" y="110" width="3" height="560" fill="#e2e2de"/>
+<circle cx="341" cy="150" r="7" fill="#111111"/>
+<rect x="380" y="128" width="180" height="8" fill="#bdbdb8"/>
+<rect x="380" y="148" width="420" height="8" fill="#ebebe7"/>
+<rect x="380" y="168" width="240" height="8" fill="#ebebe7"/>
+<rect x="1040" y="128" width="110" height="8" fill="#ebebe7"/>
+<circle cx="341" cy="240" r="7" fill="#bdbdb8"/>
+<rect x="380" y="218" width="180" height="8" fill="#bdbdb8"/>
+<rect x="380" y="238" width="330" height="8" fill="#ebebe7"/>
+<rect x="380" y="258" width="240" height="8" fill="#ebebe7"/>
+<rect x="1040" y="218" width="110" height="8" fill="#ebebe7"/>
+<circle cx="341" cy="330" r="7" fill="#bdbdb8"/>
+<rect x="380" y="308" width="180" height="8" fill="#bdbdb8"/>
+<rect x="380" y="328" width="240" height="8" fill="#ebebe7"/>
+<rect x="380" y="348" width="240" height="8" fill="#ebebe7"/>
+<rect x="1040" y="308" width="110" height="8" fill="#ebebe7"/>
+<circle cx="341" cy="420" r="7" fill="#bdbdb8"/>
+<rect x="380" y="398" width="180" height="8" fill="#bdbdb8"/>
+<rect x="380" y="418" width="420" height="8" fill="#ebebe7"/>
+<rect x="380" y="438" width="240" height="8" fill="#ebebe7"/>
+<rect x="1040" y="398" width="110" height="8" fill="#ebebe7"/>
+<circle cx="341" cy="510" r="7" fill="#bdbdb8"/>
+<rect x="380" y="488" width="180" height="8" fill="#bdbdb8"/>
+<rect x="380" y="508" width="330" height="8" fill="#ebebe7"/>
+<rect x="380" y="528" width="240" height="8" fill="#ebebe7"/>
+<rect x="1040" y="488" width="110" height="8" fill="#ebebe7"/>
+<circle cx="341" cy="600" r="7" fill="#bdbdb8"/>
+<rect x="380" y="578" width="180" height="8" fill="#bdbdb8"/>
+<rect x="380" y="598" width="240" height="8" fill="#ebebe7"/>
+<rect x="380" y="618" width="240" height="8" fill="#ebebe7"/>
+<rect x="1040" y="578" width="110" height="8" fill="#ebebe7"/>
+</svg>

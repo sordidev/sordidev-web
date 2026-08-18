@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<rect width="1200" height="750" fill="#f7f7f5"/>
+<rect x="0" y="0" width="1200" height="70" fill="#ffffff"/>
+<rect x="48" y="32" width="140" height="8" fill="#111111"/>
+<rect x="900" y="32" width="60" height="8" fill="#ebebe7"/>
+<rect x="980" y="32" width="60" height="8" fill="#ebebe7"/>
+<rect x="1060" y="32" width="90" height="8" fill="#ebebe7"/>
+<rect x="48" y="150" width="300" height="10" fill="#bdbdb8"/>
+<rect x="48" y="196" width="520" height="34" fill="#111111"/>
+<rect x="48" y="252" width="360" height="14" fill="#ebebe7"/>
+<rect x="48" y="320" width="640" height="8" fill="#ebebe7"/>
+<rect x="48" y="344" width="500" height="8" fill="#ebebe7"/>
+<rect x="48" y="368" width="360" height="8" fill="#ebebe7"/>
+<rect x="48" y="392" width="640" height="8" fill="#ebebe7"/>
+<rect x="48" y="450" width="1104" height="1" fill="#e2e2de"/>
+<rect x="48" y="490" width="40" height="8" fill="#ebebe7"/>
+<rect x="120" y="490" width="180" height="8" fill="#bdbdb8"/>
+<rect x="360" y="490" width="300" height="8" fill="#ebebe7"/>
+<rect x="1040" y="490" width="110" height="8" fill="#ebebe7"/>
+<rect x="48" y="512" width="1104" height="1" fill="#e2e2de"/>
+<rect x="48" y="536" width="40" height="8" fill="#ebebe7"/>
+<rect x="120" y="536" width="180" height="8" fill="#ebebe7"/>
+<rect x="360" y="536" width="300" height="8" fill="#ebebe7"/>
+<rect x="1040" y="536" width="110" height="8" fill="#ebebe7"/>
+<rect x="48" y="558" width="1104" height="1" fill="#e2e2de"/>
+<rect x="48" y="582" width="40" height="8" fill="#ebebe7"/>
+<rect x="120" y="582" width="180" height="8" fill="#ebebe7"/>
+<rect x="360" y="582" width="300" height="8" fill="#ebebe7"/>
+<rect x="1040" y="582" width="110" height="8" fill="#ebebe7"/>
+<rect x="48" y="604" width="1104" height="1" fill="#e2e2de"/>
+<rect x="48" y="628" width="40" height="8" fill="#ebebe7"/>
+<rect x="120" y="628" width="180" height="8" fill="#ebebe7"/>
+<rect x="360" y="628" width="300" height="8" fill="#ebebe7"/>
+<rect x="1040" y="628" width="110" height="8" fill="#ebebe7"/>
+<rect x="48" y="650" width="1104" height="1" fill="#e2e2de"/>
+<rect x="48" y="674" width="40" height="8" fill="#ebebe7"/>
+<rect x="120" y="674" width="180" height="8" fill="#ebebe7"/>
+<rect x="360" y="674" width="300" height="8" fill="#ebebe7"/>
+<rect x="1040" y="674" width="110" height="8" fill="#ebebe7"/>
+</svg>

@@ -1,0 +1,897 @@
+{
+  "personal": {
+    "name": "Rafael Sordi",
+    "role": "Full Stack Developer",
+    "location": "São Paulo, Brasil",
+    "timezone": "America/Sao_Paulo",
+    "email": "sordi.contato@gmail.com",
+    "resumeUrl": "/curriculo.pdf",
+    "availability": "available for interesting projects",
+    "neofetch": [
+      {
+        "label": "OS",
+        "value": "macOS 15.3 Sequoia"
+      },
+      {
+        "label": "Host",
+        "value": "MacBook Pro 14\" · M2 Pro"
+      },
+      {
+        "label": "Kernel",
+        "value": "Darwin 24.3.0"
+      },
+      {
+        "label": "Shell",
+        "value": "zsh 5.9"
+      },
+      {
+        "label": "Editor",
+        "value": "VS Code"
+      },
+      {
+        "label": "Location",
+        "value": "São Paulo, BR"
+      },
+      {
+        "label": "Focus",
+        "value": "Web Development"
+      },
+      {
+        "label": "Uptime",
+        "value": "4 anos"
+      },
+      {
+        "label": "Status",
+        "value": "Building"
+      }
+    ],
+    "ascii": [
+      "  ████████  ",
+      " ██████████ ",
+      "███      ███",
+      "███         ",
+      " █████████  ",
+      "  █████████ ",
+      "         ███",
+      "███      ███",
+      " ██████████ ",
+      "  ████████  "
+    ]
+  },
+  "social": [
+    {
+      "id": "github",
+      "label": "github",
+      "handle": "@sordidev",
+      "url": "https://github.com/sordidev",
+      "external": true
+    },
+    {
+      "id": "linkedin",
+      "label": "linkedin",
+      "handle": "in/sordi",
+      "url": "https://www.linkedin.com/in/rafaelferreirasordi/",
+      "external": true
+    },
+    {
+      "id": "email",
+      "label": "email",
+      "handle": "sordi.contato@gmail.com",
+      "url": "mailto:sordi.contato@gmail.com",
+      "external": false
+    },
+    {
+      "id": "resume",
+      "label": "currículo",
+      "handle": "curriculo.pdf",
+      "url": "/curriculo.pdf",
+      "external": true
+    }
+  ],
+  "about": {
+    "bio": "Desenvolvedor full stack e estudante de Análise e Desenvolvimento de Sistemas. Construo aplicações web, sistemas e experiências de e-commerce com foco em código legível, performance e manutenção.",
+
+    "file": "about.md",
+
+    "lines": [
+      {
+        "type": "heading",
+        "text": "# Sobre mim"
+      },
+      {
+        "type": "blank",
+        "text": ""
+      },
+      {
+        "type": "text",
+        "text": "Sou desenvolvedor full stack e estudante de Análise e Desenvolvimento de Sistemas."
+      },
+      {
+        "type": "text",
+        "text": "No dia a dia, transformo problemas reais em software que funciona."
+      },
+      {
+        "type": "blank",
+        "text": ""
+      },
+      {
+        "type": "text",
+        "text": "Trabalho principalmente com TypeScript, Node.js e aplicações web,"
+      },
+      {
+        "type": "text",
+        "text": "atuando do frontend ao backend, banco de dados e deploy."
+      },
+      {
+        "type": "text",
+        "text": "Também desenvolvo soluções para e-commerce e personalizações"
+      },
+      {
+        "type": "text",
+        "text": "em plataformas como a Loja Integrada."
+      },
+      {
+        "type": "blank",
+        "text": ""
+      },
+      {
+        "type": "text",
+        "text": "Gosto de entender o sistema como um todo: arquitetura, dados,"
+      },
+      {
+        "type": "text",
+        "text": "performance, experiência do usuário e o que acontece depois do deploy."
+      },
+      {
+        "type": "blank",
+        "text": ""
+      },
+      {
+        "type": "heading",
+        "text": "## Como eu trabalho"
+      },
+      {
+        "type": "blank",
+        "text": ""
+      },
+      {
+        "type": "list",
+        "text": "- prefiro código simples, legível e fácil de manter"
+      },
+      {
+        "type": "list",
+        "text": "- penso no produto inteiro, não apenas na feature"
+      },
+      {
+        "type": "list",
+        "text": "- gosto de automatizar o que pode ser automatizado"
+      },
+      {
+        "type": "list",
+        "text": "- performance e experiência fazem parte da implementação"
+      },
+      {
+        "type": "list",
+        "text": "- aprendo construindo e colocando software em produção"
+      },
+      {
+        "type": "blank",
+        "text": ""
+      },
+      {
+        "type": "text",
+        "text": "Fora do código: gosto de explorar novas tecnologias, mexer em"
+      },
+      {
+        "type": "text",
+        "text": "projetos próprios e descobrir maneiras melhores de construir software."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "id": "frontend",
+      "label": "frontend",
+      "items": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "Motion"
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "backend",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "FastAPI",
+        "REST"
+      ]
+    },
+    {
+      "id": "database",
+      "label": "database",
+      "items": [
+        "PostgreSQL",
+        "Redis",
+        "MongoDB",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "devops",
+      "label": "devops",
+      "items": [
+        "Docker",
+        "AWS"
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "tools",
+      "items": [
+        "Git",
+        "Figma",
+        "VS Code",
+        "Linux",
+        "GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "portfolio",
+      "slug": "portfolio",
+      "name": "Portfolio",
+      "description": "Portfólio pessoal com estética de terminal, modo light/dark e animações sutis. Todo o conteúdo vem de um único arquivo JSON.",
+      "year": "2026",
+      "status": "em produção",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "image": "/projects/portfolio.svg",
+      "imageAlt": "Prévia da interface do portfólio",
+      "links": {
+        "live": "https://portfolio.dev"
+      },
+      "meta": [
+        {
+          "label": "tipo",
+          "value": "projeto pessoal"
+        },
+        {
+          "label": "peso",
+          "value": "142 KB"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "consultornet",
+      "company": "Consultor Net",
+      "role": "Senior Full Stack Developer",
+      "location": "Remoto",
+      "period": "2025 — Presente",
+      "current": true,
+      "description": "Desenvolvimento de aplicações web, manutenção de sistemas legado e prestação de consultoria à centenas de e-commerces com foco na plataforma Loja Integrada, desenvolvendo plugins e aplicando melhorias de UI/UX e SEO.",
+      "tech": [
+        "TypeScript",
+        "Next.js",
+        "Nest.js",
+        "Node.js",
+        "Jquery",
+        "Scss",
+        "Tailwind CSS",
+        "Liquid",
+        "PHP",
+        "PostgreSQL"
+      ],
+      "highlights": [
+        "Fiz pate do desenvolvimento de um sistema de ponta a ponta de pagamentos e envios de e-mail",
+        "Desenvolvi um sistemas integrado com meio de pagamento, licenças de plugins integrado com uma plataforma de e-commerce",
+        "Participei do desenvolvimento de diversas empresas de e-commerce, criando soluções de ponta a ponta."
+      ]
+    },
+    {
+      "id": "freelancer",
+      "company": "Freelancer",
+      "role": "Full Stack Developer",
+      "location": "São Paulo",
+      "period": "2025 — Presente",
+      "current": true,
+      "description": "Entrega de produtos digitais sob demanda para clientes de varejo.",
+      "tech": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "MongoDB",
+        "Prisma",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "highlights": [
+        "Desenvolvi sistemas para clínicas, petshops, com sistema de pagamentos, agendamentos e relatórios",
+        "Desenvolvi um site com CMS para um clube de futebol."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "ads",
+      "institution": "Universidade Cruzeiro do Sul",
+      "degree": "Técnico em Análise e Desenvolvimento de Sistemas",
+      "period": "2025 — Presente"
+    },
+    {
+      "id": "escolaridade",
+      "institution": "Colégio Solução",
+      "degree": "Ensino Superior Completo",
+      "period": "2007 — 2024"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "jsbasicoavancado",
+      "name": "JavaScript do básico ao avançado (c/ Node.js e projetos)",
+      "issuer": "JavaScript do básico ao avançado (c/ Node.js e projetos)",
+      "year": "2024",
+      "url": "https://udemy-certificate.s3.amazonaws.com/pdf/UC-01ee53b7-cf1c-4516-827f-aa7c0d8a499b.pdf"
+    },
+    {
+      "id": "reacttypescript",
+      "name": "React Js com TypeScript do zero ao avançado na pratica",
+      "issuer": "React Js com TypeScript do zero ao avançado na pratica",
+      "year": "2024",
+      "url": "https://udemy-certificate.s3.amazonaws.com/pdf/UC-c0dd94c8-ebf3-4696-9a76-5da2120dafcc.pdf"
+    },
+    {
+      "id": "desenvolvimentoweb",
+      "name": "Desenvolvimento Web Completo - 20 cursos + 20 projetos",
+      "issuer": "Desenvolvimento Web Completo - 20 cursos + 20 projetos",
+      "year": "2024",
+      "url": "https://udemy-certificate.s3.amazonaws.com/pdf/UC-1e91d749-493d-4ebf-ae17-d9a2084b282c.pdf"
+    },
+    {
+      "id": "jquery",
+      "name": "jQuery - Curso COMPLETO Com Projetos Reais",
+      "issuer": "jQuery - Curso COMPLETO Com Projetos Reais",
+      "year": "2024",
+      "url": "https://udemy-certificate.s3.amazonaws.com/pdf/UC-2e0fe1ac-7aff-4342-84e9-1850f93c9e8f.pdf"
+    },
+    {
+      "id": "rocketseat",
+      "name": "Micro Certificados de Next.js, React, Node.js",
+      "issuer": "Micro Certificados de Next.js, React, Node.js",
+      "year": "2024",
+      "url": "#"
+    }
+  ],
+  "seo": {
+    "siteUrl": "https://portfolio.dev",
+    "title": "Rafael Sordi — Full Stack Developer",
+    "shortTitle": "portfolio.dev",
+    "description": "Desenvolvedor full stack. Aplicações web rápidas, APIs previsíveis e produtos fáceis de manter.",
+    "keywords": [
+      "full stack developer",
+      "react",
+      "typescript",
+      "node.js",
+      "portfólio"
+    ],
+    "language": "pt-BR",
+    "locale": "pt_BR",
+    "ogImage": "/og.png",
+    "twitterHandle": "@sordi",
+    "themeColor": {
+      "light": "#ffffff",
+      "dark": "#080808"
+    }
+  },
+  "settings": {
+    "shell": {
+      "user": "user",
+      "visitor": "visitor",
+      "host": "portfolio",
+      "contact": "contact@portfolio.dev",
+      "symbol": "%"
+    },
+    "theme": {
+      "default": "system",
+      "storageKey": "portfolio-theme"
+    },
+    "boot": {
+      "enabled": true,
+      "command": "ssh sordi@portfolio.dev",
+      "steps": [
+        "Resolving portfolio.dev…",
+        "Handshake ED25519 · ok",
+        "Connection established",
+        "Mounting ~/portfolio"
+      ],
+      "charDelay": 20,
+      "stepDelay": 150,
+      "exitDelay": 260
+    },
+    "statusBar": {
+      "enabled": true,
+      "clock": true
+    }
+  },
+  "ui": {
+    "nav": [
+      {
+        "id": "home",
+        "label": "~/",
+        "hint": "início"
+      },
+      {
+        "id": "about",
+        "label": "about",
+        "hint": "sobre mim"
+      },
+      {
+        "id": "projects",
+        "label": "projects",
+        "hint": "projetos"
+      },
+      {
+        "id": "experience",
+        "label": "experience",
+        "hint": "experiência"
+      },
+      {
+        "id": "contact",
+        "label": "contact",
+        "hint": "contato"
+      }
+    ],
+    "commands": {
+      "whoami": "whoami",
+      "neofetch": "neofetch",
+      "bio": "cat bio.txt",
+      "links": "ls links/",
+      "skills": "ls skills/",
+      "projects": "ls projects/",
+      "about": "cat about.md",
+      "experience": "cat experience.log",
+      "contact": "ssh contact@portfolio.dev",
+      "activity": "git log --since=2026-01-01 --oneline | wc -l",
+      "resume": "cat curriculo.md"
+    },
+    "labels": {
+      "openProject": "ver projeto",
+      "openRepo": "github",
+      "selectProject": "selecione um projeto",
+      "preview": "preview",
+      "education": "formação",
+      "certificates": "certificações",
+      "connecting": "Connecting...",
+      "connected": "Connection established.",
+      "reachMe": "You can reach me on:",
+      "skipBoot": "esc para pular",
+      "toggleTheme": "alternar tema",
+      "openNav": "abrir navegação",
+      "navPlaceholder": "digite um comando…",
+      "navEmpty": "nenhum comando encontrado",
+      "navSections": "seções",
+      "navLinks": "links",
+      "navHintSelect": "enter",
+      "navHintClose": "esc",
+      "skipToContent": "pular para o conteúdo",
+      "copy": "copiar",
+      "copied": "copiado",
+      "backToTop": "voltar ao topo",
+      "contributions": "contribuições em",
+      "openResume": "ver currículo",
+      "downloadResume": "baixar .pdf",
+      "printResume": "imprimir",
+      "closeResume": "fechar",
+      "resumeDescription": "Currículo de Rafael Sordi: experiência, skills, formação e certificações.",
+      "resumeExperience": "experiência",
+      "resumeSkills": "skills",
+      "resumeContact": "contato"
+    },
+    "footer": {
+      "rights": "Todos os direitos reservados."
+    }
+  },
+  "activity": {
+    "year": 2026,
+    "start": "2025-12-28",
+    "total": 365,
+    "sources": [
+      {
+        "label": "github",
+        "count": 346
+      },
+      {
+        "label": "bitbucket",
+        "count": 19
+      }
+    ],
+    "legend": {
+      "less": "menos",
+      "more": "mais"
+    },
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      1,
+      3,
+      1,
+      2,
+      1,
+      0,
+      1,
+      3,
+      3,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      2,
+      1,
+      1,
+      2,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      3,
+      2,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      4,
+      2,
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      3,
+      1,
+      3,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      4,
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      4,
+      1,
+      0,
+      4,
+      2,
+      1,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      1,
+      3,
+      3,
+      2,
+      0,
+      1,
+      2,
+      0,
+      2,
+      3,
+      1,
+      3,
+      0,
+      0,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      3,
+      2,
+      4,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      2,
+      0,
+      0,
+      1,
+      0,
+      4,
+      0,
+      1,
+      0,
+      0,
+      2,
+      5,
+      1,
+      1,
+      3,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      2,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      3,
+      0,
+      0,
+      2,
+      2,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      3,
+      0,
+      2,
+      0,
+      4,
+      2,
+      1,
+      3,
+      0,
+      0,
+      0,
+      2,
+      4,
+      2,
+      4,
+      2,
+      0,
+      0,
+      2,
+      1,
+      0,
+      3,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  }
+}
